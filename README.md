@@ -10,13 +10,25 @@
 - Open to internships in AI, ML, and Cybersecurity
 
 ## Technical Skills
+## Technical Skills
 
-- **Languages:** Python, Java, C, JavaScript, SQL
-- **Web:** HTML, CSS, Node.js, Express
-- **Databases:** MySQL, SQLite
-- **Cybersecurity:** Nmap, Wireshark, TCP/IP
-- **AI/ML:** Machine Learning, Data Analysis
-- **Tools:** Git, GitHub
+### Programming Languages
+[![Languages](https://skillicons.dev/icons?i=py,java,c,js)](https://skillicons.dev)
+
+### Web Development
+[![Web](https://skillicons.dev/icons?i=html,css,nodejs,express)](https://skillicons.dev)
+
+### Databases
+[![Databases](https://skillicons.dev/icons?i=mysql,sqlite)](https://skillicons.dev)
+
+### Cybersecurity
+Nmap | Wireshark | TCP/IP
+
+### Tools
+[![Tools](https://skillicons.dev/icons?i=git,github)](https://skillicons.dev)
+
+### AI & Machine Learning
+Machine Learning | Data Analysis
 
 ## Featured Projects
 
