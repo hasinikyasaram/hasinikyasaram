@@ -1,4 +1,3 @@
-```markdown
 # Hi, I'm Hasini Kyasaram
 
 ## About Me
@@ -35,4 +34,4 @@
 - **Email:** hasinikyasaram@gmail.com
 - **GitHub:** [hasinikyasaram](https://github.com/hasinikyasaram)
 - **HackerRank:** [Hasini_kyasaram](https://www.hackerrank.com/profile/Hasini_kyasaram)
-```
+
