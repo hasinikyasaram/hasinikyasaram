@@ -2,14 +2,13 @@
 
 ## About Me
 
-- B.Tech CSE (Cyber Security), graduating in 2028
+- B.Tech CSE (Cyber Security), graduating in 2028 in Geethanjali College of Engineering and technology 
 - Based in Hyderabad, India
 - Interested in Cybersecurity, AI, and Machine Learning
 - I build projects using Python and web technologies
 - Currently exploring LLMs and DevOps
 - Open to internships in AI, ML, and Cybersecurity
 
-## Technical Skills
 ## Technical Skills
 
 ### Programming Languages
@@ -36,10 +35,6 @@ Machine Learning | Data Analysis
 - **AI-Driven Skill Matching System** – Job and internship recommendations
 - **TCP Client-Server Application** – Python networking project
 - **Titanic Survival Prediction** – Machine learning classification
-
-## GitHub Streak
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=hasinikyasaram&theme=tokyonight)](https://github.com/hasinikyasaram)
 
 ## Connect With Me
 
