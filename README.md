@@ -1,16 +1,38 @@
-## Hi there 👋
+```markdown
+# Hi, I'm Hasini Kyasaram
 
-<!--
-**hasinikyasaram/hasinikyasaram** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+- B.Tech CSE (Cyber Security), graduating in 2028
+- Based in Hyderabad, India
+- Interested in Cybersecurity, AI, and Machine Learning
+- I build projects using Python and web technologies
+- Currently exploring LLMs and DevOps
+- Open to internships in AI, ML, and Cybersecurity
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+
+- **Languages:** Python, Java, C, JavaScript, SQL
+- **Web:** HTML, CSS, Node.js, Express
+- **Databases:** MySQL, SQLite
+- **Cybersecurity:** Nmap, Wireshark, TCP/IP
+- **AI/ML:** Machine Learning, Data Analysis
+- **Tools:** Git, GitHub
+
+## Featured Projects
+
+- **ShipTrack Sentinel** – Secure shipment tracking system
+- **AI-Driven Skill Matching System** – Job and internship recommendations
+- **TCP Client-Server Application** – Python networking project
+- **Titanic Survival Prediction** – Machine learning classification
+
+## GitHub Streak
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=hasinikyasaram&theme=tokyonight)](https://github.com/hasinikyasaram)
+
+## Connect With Me
+
+- **Email:** hasinikyasaram@gmail.com
+- **GitHub:** [hasinikyasaram](https://github.com/hasinikyasaram)
+- **HackerRank:** [Hasini_kyasaram](https://www.hackerrank.com/profile/Hasini_kyasaram)
+```
