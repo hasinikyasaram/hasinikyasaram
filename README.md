@@ -2,8 +2,8 @@
 
 ## About Me
 
-- B.Tech CSE (Cyber Security), graduating in 2028 in Geethanjali College of Engineering and technology 
-- Based in Hyderabad, India
+- B.Tech CSE-Cyber Security, graduating in 2028 from Geethanjali College of Engineering and technology 
+- I am from Hyderabad, India
 - Interested in Cybersecurity, AI, and Machine Learning
 - I build projects using Python and web technologies
 - Currently exploring LLMs and DevOps
